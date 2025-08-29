@@ -1,12 +1,12 @@
 'use client'
-import "./globals.css";
-import { ReactNode } from "react";
+import { Box, Flex } from "@chakra-ui/react";
 import { Geist, Geist_Mono } from "next/font/google";
-import { ChakraProvider, Box, Flex } from "@chakra-ui/react";
-import Sidebar from "../components/common/Sidebar";
-import Header from "../components/common/Navbar";
-import { Provider } from "../components/ui/provider";
 import { usePathname } from "next/navigation";
+import { ReactNode } from "react";
+import Header from "../components/common/Navbar";
+import Sidebar from "../components/common/Sidebar";
+import { Provider } from "../components/ui/provider";
+import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({
